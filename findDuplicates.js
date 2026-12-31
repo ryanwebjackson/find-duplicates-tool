@@ -1,4 +1,4 @@
-function findDuplicates(items, keys) {
+export function findDuplicates(items, keys) {
   const groups = new Map();
   for (const item of items) {
     const key = JSON.stringify(keys.map(k => item[k]));
