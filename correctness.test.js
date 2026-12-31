@@ -28,6 +28,8 @@ test("requires both properties to match", () => {
   ]), []);
 });
 
+// Case-sensitivity=true is an arguable requirement:
+// update this test and the implementation code if deemed necessary. 
 test("is case-sensitive", () => {
   assert.deepEqual(ids([user(1, "a", "John"), user(2, "a", "john")]), []);
 });
